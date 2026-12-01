@@ -23,5 +23,5 @@ Raw sales data often contains formatting inconsistencies, missing values, and un
 - **Country Based Revenue**
 - **Sales Channel Revenue**
 - **Region Based Revenue**
-- **CountryWise Map Revenue** `[Insert 1–2 concise insights from your charts]`
+- **CountryWise Map Revenue** 
 
